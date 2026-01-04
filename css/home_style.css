@@ -1,0 +1,132 @@
+/*voting form*/
+#voting_form p{
+    margin-left:10px;
+}
+#voting_form input{
+    margin-left:5%;
+    font-size: 16px;
+
+}
+
+main{
+    padding: 10px;
+    background-image: url("backgroundCircle.png");
+    background-repeat: repeat;
+    background-size: 400px;
+
+    height: 74%;
+}
+
+
+#vote_sub{
+    position: absolute;
+    bottom:.5em;
+    right:1em;
+    width: 50px;
+    height: 20px;
+}
+
+#quote{
+    margin: 0;
+}
+
+#author{
+    text-align: right;
+    color: blue;
+    margin-right: 10%;
+}
+
+#index_left{
+    height: 155px;
+}
+
+#index_right{
+    height: 300px;
+}
+
+#index-left-bottom{
+    height: 140px;
+}
+
+.container{
+    margin: 50px;
+    height: 700px;
+    width: 100%;
+    background-color: white;
+    box-shadow: -5px 5px 2px 2px rgb(56, 72, 105);
+}
+
+.albumCover{
+    width: 50px;
+    margin: 0 10px 0 10%;
+    float: left;
+    border-radius: 3px;
+
+}
+
+
+.music-top{
+    padding-left: 3px;
+    background-color: white;
+    width: 100%;
+    height: 80px;;
+    font-size: 15px;
+}
+
+
+.music-top p{
+    margin: 0;
+    padding: 0;
+}
+
+.songListing{
+    margin: 2px;
+    padding-top: 2px;
+    margin-left:2% ;
+    margin-Right:2% ;
+    text-align: center;
+   background-color: rgba(225, 233, 175, 0.825);
+   border-radius: 30px;
+   height: 55px;
+   
+   
+}
+/*media queries*/
+@media screen and (max-width:800px){
+    .container{
+        margin:50px;
+        width: 90%;
+        height: 1000px;
+    }
+
+    main{
+        height: 81%;
+    }
+}
+
+
+@media screen and (min-width:800px){
+
+    .right-bottom{
+        width: 100%;
+    }
+}
+@media screen and (max-width:1000px) {
+
+    #index_left{
+        height: 160px;
+    }
+
+    #index-left-bottom{
+        height: 120px;
+    }
+
+    #voting_form{
+        font-size: 13px;
+    
+    }
+    .right-bottom{
+        width: 100%;
+    }
+
+}

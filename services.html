@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio website">
+    <meta name="keywords" content="HTML, CSS, JS, Front-end">
+    <meta name="author" content="Abby Gamboa">
+    <title>Services</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/services_style.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link href="https://fonts.cdnfonts.com/css/jhc-genetic" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Sixtyfour&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>        
+    <script src="script.js"></script>
+    
+</head>
+<body class="body">
+    <div class="container">
+        <header>
+            <div class="dropdown">
+                <div class="backing" id="homeLink"><a href="index.html">Home</a><br></div>
+                <div class="backing"><a href="about.html">About Me</a><br></div>
+                <div class="backing"><a href="contact.html">Contact Me</a><br></div>
+                <div class="backing"><a href="services.html">Services</a></div>
+            </div>
+            <h1 class="title">Abby Gamboa-Front End Developer</h1>
+        </header>
+        <main>
+            <section class="nav-bar">
+                <h2>🧭 Navigation</h2>
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Me</a>
+                <a href="contact.html" class="nav-link">Contact Me</a>
+                <a href="services.html" class="nav-link">Services</a>
+            </section>
+
+            <section class="smallPortion">
+                <div class="top">
+                    <p>📑 Resume:<a href="css/Abby_Gamboa.pdf" download="Abby_Gamboa.pdf"><img src="css/folder.png" alt="" width="32px"></a></p>
+                    
+                </div>
+                <div class="bottom">
+                    <p>👍 Follow Me: 
+                        <a href="https://www.linkedin.com/in/abby-gamboa-06x0026/"><img src="css/linkIn.png" alt="" width="56px"></a>
+                        <a href="https://github.com/AbbyGamboa"><img src="css/oldGithub.png" alt="" width="56px"></a>
+                    </p>
+                </div>
+            </section>
+
+            <section class="middlePortion">
+                <div class="serviceProj">
+                   <div class="banner">
+                        <p>🗄️ Projects </p>
+                       
+                   </div>
+                   <div class="border">
+
+                   </div>
+                   <div class="table">
+                        <table>
+                            <tr>
+                                <td>
+                                    <img src="css/photos/3.png" alt="" class="imageLeft">
+                                
+                                </td>
+                                <td> 
+                                    <a href="https://www.theaterforcharity.com" style="text-decoration: none;"><h4 class="textRight">Theater For Charity</h4></a>
+                                    <p>TFC website using WIX and custom HTML, CSS and Javascript.</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <img src="css/photos/cash.png" alt=""  class="imageLeft">
+                                    
+                                </td>
+                                <td> 
+                                    <a href="https://www.freecodecamp.org/avg026" style="text-decoration: none;"><h4 class="textRight">Cash Register</h4></a>
+                                    <p>Certification required project using Javascript arrays.</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <img src="css/photos/mock.png" alt="" class="imageLeft">
+                                    
+                                </td>
+                                <td> 
+                                    <a href="https://abbygamboa.github.io/EmaWebsite/" style="text-decoration: none;"><h4 class="textRight">Mock landing page</h4></a>
+                                    <p>Personal project of my sister's art store.</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <img src="css/photos/CSharp.png" alt="" class="imageLeft">
+                                    
+                                </td>
+                                <td> 
+                                    <a href="https://abbygamboa.github.io/C-Documentation/" style="text-decoration: none;"><h4 class="textRight">C# documentation Webpage</h4></a>
+                                    <p>Certification required project/class project for Programming Language course.</p>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                
+
+                <div class="right">
+                    <div class="banner">
+                        <p>📊 Percentage of my projects</p>
+                    </div>
+                    <div class="border">
+
+                    </div>
+
+                    <div id="chart-container">
+                        <canvas id="myChart"></canvas>
+                    </div>
+
+                </div>
+            </section>
+            
+        </main>
+
+        <footer>
+            <p><a href="https://www.webdesignmuseum.org/gallery/spoono-in-2003">Inspired by Spoono in 2003</a></p>
+        </footer>
+    </div>
+    
+</body>
+</html>

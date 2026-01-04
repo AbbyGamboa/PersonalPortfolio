@@ -1,0 +1,121 @@
+/*styling chart*/
+#chart-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90%;
+}
+
+#myChart{
+    width: 100%;
+}
+
+.imageLeft{
+    width:100px;
+    height:100px;
+    object-fit: cover;
+    border: dotted thin blue;
+}
+
+/* adjusting the table to make it look cool*/
+table{
+    width: 100%;
+    text-align: left;
+}
+
+table h4{
+    color: blue;
+}
+
+table h4:hover{
+    color: rgb(132, 132, 218);
+}
+
+
+tr:not(:last-child){
+    border-bottom: dotted thin blue;
+
+}
+
+td:nth-child(odd){
+    width: 25%;
+    height: 110px;
+    padding:5px;
+}
+
+
+tr:nth-child(even){
+    background-color: rgba(85, 140, 234, 0.756);
+}
+
+
+
+/*included in service page only*/
+
+.left p, .left h2, .left h3, 
+.serviceProj p, .serviceProj h2, .serviceProj h3{
+   padding: 10px;
+
+}
+
+main{
+    padding: 10px;
+    background-image: url("backgroundCircle.png");
+    background-repeat: repeat;
+    background-size: 400px;
+
+    height: 78%;
+}
+
+.serviceProj{
+    height: 484px;
+    float: left;
+    width: 47%;
+    background-color: white;
+}
+
+.container{
+    height: 800px;
+}
+
+/*media queries*/
+@media screen and (max-width:1000px){
+    .serviceProj{
+
+        height: 580px;
+    }
+
+    .container{
+        height: 890px;
+    }
+
+    .main{
+        height: 99%;
+    }
+}
+
+@media screen and (max-width:800px){
+    .serviceProj{
+        width: 100%;
+        margin-bottom: 10px;
+        height: 483px;
+    }
+    
+    .container{
+        margin:50px;
+        width: 90%;
+        height: 1300px;
+    }
+
+    main{
+        height: 85%;
+    }
+}
+
+@media screen and (max-width: 770px){
+
+    .serviceProj{
+        width: 100%;
+    }
+
+}

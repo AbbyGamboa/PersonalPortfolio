@@ -1,0 +1,218 @@
+/*image container*/
+.image-container{
+    position: relative;
+    width: 100%;
+
+}
+
+/* Make the image to responsive */
+.image, .icon{
+    width: 400px; 
+    height: 400px; 
+    display: block;
+    margin: auto;
+    object-fit: cover;
+    border-radius: 13%;
+    transition: .5s ease;
+    backface-visibility: hidden;
+
+}
+
+main{
+    padding: 10px;
+    background-image: url("backgroundCircle.png");
+    background-repeat: repeat;
+    background-size: 400px;
+
+    height: 80%;
+}
+
+/* The overlay effect (full height and width) - lays on top of the container and over the image */
+.overlay {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    width: 100%;
+    opacity: 0;
+    transition: .3s ease;
+}
+
+/* When you mouse over the container, fade in the overlay icon*/
+.image-container:hover .overlay {
+    opacity: 1;
+}
+
+/* The icon inside the overlay is positioned in the middle vertically and horizontally */
+.icon {
+    color: white;
+    font-size: 100px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+/*adjusting the right side and container*/
+.right{
+    height: 150px;
+}
+
+.right-bottom{
+    height: 129px;
+}
+
+
+.container{
+    height: 1300px;
+}
+
+main{
+    height: 84%;
+}
+
+/*adding in the bottom content*/
+.bottom_content{
+    height: 470px;
+    width: 100%;
+    background-color: white;
+    float: left;
+    margin-top: 10px;
+}
+
+.TFC_JOB, .TFC, .idTech{
+    padding-left: 10px;
+}
+
+
+/*table for relavant courses taken*/
+table{
+    width: 100%;
+    margin: 20px;
+}
+
+/*skills portion*/
+.skillPortion{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 25px;
+    font-size: 14px;
+    
+}
+
+.skillPortion li{
+    width: 50px;
+    
+}
+
+@media screen and (max-width:1500px){
+    .container{
+        margin:50px;
+        width: 90%;
+        height: 1300px;
+    }
+    table{
+        font-size: 12px;
+    }
+    .bottom_content{
+        height: 500px;
+    }
+    main{
+        height: 86%;
+    }
+
+}
+
+@media screen and (max-width:1000px){
+
+    .bottom_content{
+        height: 550px;
+    }
+    
+    .container{
+        margin:50px;
+        width: 90%;
+        height: 1560px;
+    }
+
+    main{
+        height: 88%;
+    }
+
+    
+}
+
+
+@media screen and (max-width:900px){
+   
+    
+    .container{
+        margin:50px;
+        width: 90%;
+        height: 1510px;
+    }
+
+    main{
+        height: 88%;
+    }
+}
+
+@media screen and (max-width:980px){
+    .right{
+        height: 200px;
+    }
+    
+}
+
+@media screen and (max-width: 430px){
+    .bottom_content{
+        height: 900px;
+    }
+}
+
+@media screen and (max-width: 725px){
+    .bottom_content{
+        height: 600px;
+    }
+}
+
+
+@media screen and (max-width: 700px){
+    .bottom_content{
+        height:710px;
+    }
+}
+@media screen and (max-width:800px){
+    .container{
+        margin:50px;
+        width: 90%;
+        height: 1870px;
+    }
+
+    .right{
+        height: 150px;
+    }
+    main{
+        height: 90%;
+    }
+    .skillPortion li{
+        font-size: 11px;
+    }
+    
+
+}
+
+
+/*media queries*/
+@media screen and (max-width:1000px) {
+    .image, .icon{
+        width: 300px; 
+        height: 300px; 
+    }
+
+}

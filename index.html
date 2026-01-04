@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio website">
+    <meta name="keywords" content="HTML, CSS, JS, Front-end">
+    <meta name="author" content="Abby Gamboa">
+    <title>Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home_style.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link href="https://fonts.cdnfonts.com/css/jhc-genetic" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/square-dance" rel="stylesheet">
+    <script src="script.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Sixtyfour&display=swap" rel="stylesheet">
+</head>
+<body class="body">
+
+    <div class="container" id="index_container">
+        <header>
+            <div class="dropdown" aria-label="menu">
+                <div class="backing" id="homeLink"><a href="index.html">Home</a><br></div>
+                <div class="backing"><a href="about.html">About Me</a><br></div>
+                <div class="backing"><a href="contact.html">Contact Me</a><br></div>
+                <div class="backing"><a href="services.html">Services</a></div>
+            </div>
+            <h1 class="title">Abby Gamboa-Front End Developer</h1>
+        </header>
+        <main>
+            <section class="nav-bar" aria-label="menu">
+                <h2>🧭 Navigation</h2>
+                <a href="index.html" class="nav-link ">Home</a>
+                <a href="about.html" class="nav-link">About Me</a>
+                <a href="contact.html" class="nav-link">Contact Me</a>
+                <a href="services.html" class="nav-link">Services</a>
+            </section>
+            <section class="smallPortion">
+                <div class="music-top">
+                    <p>Listening to: </p>
+                    <div class="songListing oldshadow">
+                        <div id="body"></div>
+                        <p id="artist">Artist: </p>
+                        <p id="title">Title: </p>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="middlePortion">
+                <div class="left" id="index_left">
+                    <div class="banner">
+                        <p>🗣️ Quote of the day</p>
+                    </div>
+                    <div class="border">
+                        
+                    </div>
+                    <blockquote id="quote"></blockquote>
+                    <p id="author"></p>
+
+                </div>
+                <div class="right" id="index_right">
+                    <div class="banner">
+                        <p>🙋 Hello World!</p>
+                    </div>
+                    <div class="border">
+                        
+                    </div>
+                    <H1 id="para">Welcome to my portfolio website!</H1>
+                    <h3 id="para"> Feel free to look around, interact with some features and get to know me!</h3>
+                </div>
+
+                <div class="left-bottom" id="index-left-bottom">
+                    <div class="banner">
+                        <p>🗳️ Vote!</p>
+                    </div>
+                    <div class="border">
+                        
+                    </div>
+                    
+                    <form action="" id="voting_form">
+                        <p>What is your favorite programming language?</p>
+                        <input type="radio" name="fav_lang" value="javascript" id="vote">
+                        <label for="javascript">Javascript</label>
+                        <input type="radio" name="fav_lang" value="python" id="vote">
+                        <label for="python">Python</label>
+                        <input type="radio" name="fav_lang" value="C#" id="vote">
+                        <label for="c_sharp">C#</label>
+                        <input type="radio" name="fav_lang" value="PHP" id="vote">
+                        <label for="PHP">PHP</label>
+                        
+                    </form>
+                </div>
+
+                
+            </section>
+        </main>
+
+        <footer>
+            <p><a href="https://www.webdesignmuseum.org/gallery/spoono-in-2003">Inspired by Spoono in 2003</a></p>
+        </footer>
+    </div>
+    
+</body>
+</html>
